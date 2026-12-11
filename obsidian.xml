@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="obsidian" fetch="https://github.com/xiaomi-obsidian-dev" revision="lineage-24.0" />
+
+  <!-- Device -->
+  <project path="device/xiaomi/obsidian" name="android_device_xiaomi_obsidian" remote="obsidian" />
+  <project path="device/xiaomi/obsidian-kernel" name="android_device_xiaomi_obsidian-kernel" remote="obsidian" />
+  <project path="vendor/xiaomi/obsidian" name="android_vendor_xiaomi_obsidian" remote="obsidian" />
+
+  <!-- MiuiCamera -->
+  <project path="device/xiaomi/obsidian-miuicamera" name="android_device_xiaomi_obsidian-miuicamera" remote="obsidian" />
+  <project path="vendor/xiaomi/obsidian-miuicamera" name="android_vendor_xiaomi_obsidian-miuicamera" remote="obsidian" />
+
+  <!-- Common -->
+  <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="obsidian" />
+  <project path="hardware/mediatek" name="android_hardware_mediatek" remote="obsidian" />
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="obsidian" />
+</manifest>
