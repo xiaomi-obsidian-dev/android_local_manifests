@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="obsidian" fetch="https://github.com/xiaomi-obsidian-dev" revision="lineage-24.0" />
+  <remote name="obsidian" fetch="https://github.com/xiaomi-obsidian-dev" revision="lunaris-16.2" />
 
   <!-- Device -->
   <project path="device/xiaomi/obsidian" name="android_device_xiaomi_obsidian" remote="obsidian" />
