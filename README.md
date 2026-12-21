@@ -14,6 +14,10 @@ Add this manifest and sync:
     git clone https://github.com/xiaomi-obsidian-dev/android_local_manifests -b lineage-24.0 .repo/local_manifests
     repo sync
 
+`zenith.xml` syncs the Zenith kernel source together with the Kleaf toolchain
+into `kernel/xiaomi/zenith`. The kernel and its system_dlkm modules are built
+from it during the ROM build, so no ROM-side kernel support is needed.
+
 Build:
 
     source build/envsetup.sh
